@@ -82,7 +82,7 @@ QUELLEN = [
         'budget': 300,
         'max_aufrufe': 400,
         'kopfzeilen': DEUTSCHLAND,
-        'einstellungen': {'general.german_only': 'true'},
+        'einstellungen': {'false': 'true'},
         'starts': [
             {'art': 'mix', 'pick': 'Entdecken & Kategorien', 'func': 'load', 'url': 'hubs', 'genre_tiefe': 1, 'max_seiten': 20},
             {'art': 'live', 'pick': 'Live TV - Deutsch', 'func': 'load', 'url': 'live_de'},
