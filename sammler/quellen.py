@@ -1,11 +1,9 @@
 # -*- coding: utf-8 -*-
 # zusatzmetall | IT('s) Possible
-# 2026.11.29
+# 2026.11.25
 
 DE_IP = '91.12.34.56'
 DEUTSCHLAND = {'X-Forwarded-For': DE_IP}
-AT_IP = '80.108.12.34'
-OESTERREICH = {'X-Forwarded-For': AT_IP}
 
 ALLGEMEIN = {
     'parallel': 4,
@@ -83,7 +81,7 @@ QUELLEN = [
         'prio': 50,
         'budget': 300,
         'max_aufrufe': 120,
-        'kopfzeilen': OESTERREICH,
+        'kopfzeilen': DEUTSCHLAND,
         'einstellungen': {'general.german_only': 'true'},
         'starts': [
             {'art': 'mix', 'pick': 'Entdecken & Kategorien', 'func': 'load', 'url': 'hubs', 'genre_tiefe': 1, 'max_seiten': 4},
